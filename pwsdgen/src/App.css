@@ -1,0 +1,93 @@
+
+.container {
+  width: 350px;
+  margin: 60px auto;
+  padding: 25px;
+  border-radius: 15px;
+  background: #1e1e2f;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  color: #fff;
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Heading */
+.container h2 {
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Password input */
+.password-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 15px;
+  background: #2c2c3e;
+  color: #fff;
+}
+
+/* Checkbox section */
+.options {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Number input */
+.length-input {
+  width: 60px;
+  padding: 5px;
+  border-radius: 6px;
+  border: none;
+  margin-left: 10px;
+  background: #2c2c3e;
+  color: #fff;
+}
+
+/* Button */
+.generate-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6c63ff, #8f94fb);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.generate-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Copy button (optional) */
+.copy-btn {
+  margin-top: 10px;
+  padding: 8px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: #00c9a7;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.copy-btn:hover {
+  background: #00a98f;
+}

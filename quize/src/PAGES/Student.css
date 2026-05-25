@@ -1,0 +1,117 @@
+.heading {
+  margin-bottom: 15px;
+}
+
+/* Quiz cards */
+.quiz-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.quiz-card-pro {
+  padding: 20px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: white;
+  transition: 0.3s;
+}
+
+.quiz-card-pro:hover {
+  transform: scale(1.05);
+}
+
+/* History */
+.history-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.history-card {
+  padding: 15px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.05);
+}
+
+/* Timer */
+.timer {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.timer.danger {
+  color: red;
+  font-weight: bold;
+}
+
+/* Progress */
+.progress {
+  height: 8px;
+  background: #ddd;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: #22c55e;
+}
+
+/* Options */
+.options button {
+  display: block;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+}
+
+.options button.active {
+  background: #3b82f6;
+  color: white;
+}
+
+/* Buttons */
+.btns {
+  margin-top: 15px;
+}
+
+.submit {
+  background: #22c55e;
+  color: white;
+}
+
+/* Center result */
+.center {
+  text-align: center;
+}
+.leaderboard {
+  margin-top: 10px;
+}
+
+.leader-card {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.05);
+}
+
+.badge-box {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, gold, orange);
+  color: black;
+}
+
+.achievements {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.05);
+}

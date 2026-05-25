@@ -1,0 +1,301 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  background: #000;
+}
+
+/* BACKGROUND IMAGE */
+body::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0.5;
+  width: 100%;
+  height: 100%;
+  background: url("./Img/BG.png");
+  background-position: center;
+  background-size: cover;
+}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  padding: 25px 60px;
+  z-index: 2;
+}
+
+nav a img {
+  width: 167px;
+}
+
+/* 🔥 FORM WRAPPER */
+.form-wrapper {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 450px;
+  padding: 70px;
+  border-radius: 12px;
+
+  background: rgba(0, 0, 0, 0.85);
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* 🔴 FULL ROTATING GLOW */
+.form-wrapper::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(0deg);
+
+  background: conic-gradient(
+    transparent,
+    #e50914,
+    #ff0000,
+    #e50914,
+    transparent
+  );
+
+  animation: rotate 3s linear infinite;
+}
+
+/* INNER DARK BOX */
+.form-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  background: rgba(0, 0, 0, 0.9);
+  border-radius: 10px;
+  z-index: 1;
+}
+
+/* CONTENT ABOVE GLOW */
+.form-wrapper * {
+  position: relative;
+  z-index: 2;
+}
+
+/* ROTATION */
+@keyframes rotate {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+/* HEADING */
+.form-wrapper h2 {
+  color: #fff;
+  font-size: 2rem;
+}
+
+/* FORM */
+.form-wrapper form {
+  margin: 25px 0 65px;
+}
+
+/* INPUT WRAPPER */
+.form-control {
+  height: 50px;
+  position: relative;
+  margin-bottom: 16px;
+}
+
+/* INPUT */
+.form-control input {
+  height: 100%;
+  width: 100%;
+  background: #333;
+  border: none;
+  outline: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 1rem;
+  padding: 0 20px;
+}
+
+/* INPUT FOCUS */
+.form-control input:is(:focus, :valid) {
+  background: #444;
+  padding: 16px 20px 0;
+}
+
+/* LABEL */
+.form-control label {
+  position: absolute;
+  left: 20px;
+  top: 65%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  color: #8c8c8c;
+  pointer-events: none;
+  transition: all 0.2s ease;
+}
+
+/* FLOAT LABEL */
+.form-control input:focus ~ label,
+.form-control input:valid ~ label {
+  top: 8px;
+  transform: none;
+  font-size: 0.75rem;
+}
+
+/* BUTTON */
+form button {
+  width: 100%;
+  padding: 16px 0;
+  font-size: 1rem;
+  background: #e50914;
+  color: #fff;
+  font-weight: 500;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  margin: 25px 0 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+form button:hover {
+  background: #c40812;
+}
+
+/* LINKS */
+.form-wrapper a {
+  text-decoration: none;
+}
+
+.form-wrapper a:hover {
+  text-decoration: underline;
+}
+
+.form-wrapper :where(label, p, small, a) {
+  color: #b3b3b3;
+}
+
+/* HELP SECTION */
+.form-help {
+  display: flex;
+  justify-content: space-between;
+}
+
+.remember-me {
+  display: flex;
+}
+
+.remember-me input {
+  margin-right: 5px;
+  accent-color: #b3b3b3;
+}
+
+.form-help :where(label, a) {
+  font-size: 0.9rem;
+}
+
+/* TEXT */
+.form-wrapper p a {
+  color: #fff;
+}
+
+.form-wrapper small {
+  display: block;
+  margin-top: 15px;
+  color: #b3b3b3;
+}
+
+.form-wrapper small a {
+  color: #0071eb;
+}
+
+/* SELECT */
+.select-box {
+  width: 100%;
+  height: 100%;
+  background: #333;
+  border: none;
+  color: #fff;
+  padding: 0 20px;
+  border-radius: 4px;
+}
+
+/* EXTRA UI */
+.form-header .subtitle {
+  font-size: 0.9rem;
+  color: #b3b3b3;
+  margin-top: 5px;
+}
+
+.error-text {
+  color: #e50914;
+  font-size: 0.8rem;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.form-control.error input {
+  border: 1px solid #e50914;
+}
+
+.login-btn {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.form-footer {
+  margin-top: 20px;
+}
+
+.form-footer p a {
+  color: #fff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 740px) {
+  body::before {
+    display: none;
+  }
+
+  nav,
+  .form-wrapper {
+    padding: 20px;
+  }
+
+  nav a img {
+    width: 140px;
+  }
+
+  .form-wrapper {
+    width: 100%;
+    top: 45%;
+  }
+
+  .form-wrapper form {
+    margin: 25px 0 40px;
+  }
+}
+.logo {
+  width: 160px;
+  filter: drop-shadow(0 0 10px rgba(229, 9, 20, 0.7));
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 20px rgba(229, 9, 20, 1));
+}

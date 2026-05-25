@@ -1,0 +1,117 @@
+/* HERO */
+.menu-hero {
+  height: 50vh;
+  background: url("https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1600&q=80")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  width: 100%;
+  height: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-overlay h1 {
+  font-size: 48px;
+}
+
+.menu-overlay span {
+  color: #ff9800;
+}
+
+/* MENU SECTION */
+.menu-section {
+  padding: 80px 8%;
+  text-align: center;
+  background: #f8f5f2;
+}
+
+/* TABS */
+.menu-tabs {
+  margin-bottom: 40px;
+}
+
+.menu-tabs button {
+  padding: 10px 25px;
+  margin: 0 10px;
+  border: none;
+  border-radius: 25px;
+  background: #ddd;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu-tabs button.active,
+.menu-tabs button:hover {
+  background: #ff9800;
+  color: white;
+}
+
+/* GRID */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* CARD */
+.menu-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.menu-content {
+  padding: 20px;
+}
+
+.menu-content h3 {
+  margin-bottom: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: #6f4e37;
+  margin-bottom: 15px;
+}
+
+.order-btn {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  background: #ff9800;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-btn:hover {
+  background: #e68900;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .menu-overlay h1 {
+    font-size: 32px;
+  }
+}
